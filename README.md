@@ -11,14 +11,6 @@ Projet réalisé en binôme en méthode agile, avec un back-end PHP / MySQL et u
 
 ---
 
-## 📸 Aperçu
-
-| Accueil | Boutique | Panier |
-|---|---|---|
-| ![Accueil](docs/screenshots/accueil.png) | ![Boutique](docs/screenshots/boutique.png) | ![Panier](docs/screenshots/panier.png) |
-
----
-
 ## ✨ Fonctionnalités
 
 - **Catalogue de produits** avec filtres par catégorie et recherche
