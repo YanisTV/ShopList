@@ -117,4 +117,3 @@ Le front ne parle jamais directement à la base : chaque page charge ses donnée
 ## 👥 Auteurs
 
 - **Yanis Amand** · [@YanisTV](https://github.com/YanisTV)
-- **PRÉNOM NOM** · [@pseudo-du-binome](https://github.com/pseudo-du-binome)
